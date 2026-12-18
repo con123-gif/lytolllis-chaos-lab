@@ -1,0 +1,4 @@
+# Local interference
+Actual Python execution: import math,cmath; p=(1+math.sqrt(5))/2; q=math.pi/math.e*cmath.exp(2j*math.pi/p**2); s=(1+q)/2; d=(1-q)/2; print(abs(q),abs(s),abs(d),abs(s)**2+abs(d)**2)
+Output: 1.1557273497909217 0.397275392044116 1.0050000579122211 1.167852853527374.
+At n=100, |s|^n=8.112720059757902e-41, |d|^n=1.6466779809227. Independent branching total squared amplitude=(|s|²+|d|²)^n=5480404.609594258 at n=100. Equal weighting and independent branching are assumptions. Near-critical opposition is not exact stability, not evidence of unique constants, and not dimensional emergence. The scalar modes remain complex. Critical gain for |D|=1 is cos(theta)+sqrt(3+cos(theta)^2). Compare other angles and gains before assigning significance. Preserve earlier archives. This calculation was actually executed; earlier claims lacking execution evidence require independent verification.
